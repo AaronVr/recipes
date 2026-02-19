@@ -5,6 +5,7 @@
   "main": "eleventy.config.js",
   "scripts": {
     "prepare": "eleventy",
+    "mise-en-place": "eleventy --pathprefix=/recipes/",
     "serve": "eleventy --serve"
   },
   "keywords": [],
