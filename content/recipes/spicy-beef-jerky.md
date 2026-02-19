@@ -21,7 +21,7 @@ title: Spicy Beef Jerky
 
 ### Step 1: Cut the Beef into Strips
 
-Cut the beef into thin strips of approximately 0.5 mm thickness. A little
+Cut the beef into thin strips of approximately 5 mm thickness. A little
 more or less does not matter too much, but large variations in thickness
 will result in different drying speeds for the pieces, leading some to be
 leathery while others are still too wet.
