@@ -21,21 +21,41 @@ body {
     margin: 0 auto;
 }
 
-h1,
-h2,
-h3 {
-    line-height: 1.2;
-    margin-top: 0;
-}
-
 h1 {
-    font-size: 3rem;
-    margin-bottom: 2rem;
+    line-height: 1.5;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
 }
 
 h2 {
+    line-height: 1.5;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    line-height: 1.5;
+    margin-top: 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-top: 0rem;
+    margin-bottom: 1rem;
+}
+
+blockquote {
+    margin: 1.5rem 0;
+    padding-left: 1rem;
+    border-left: 4px solid var(--blue-300);
+}
+
+p + h3 {
     margin-top: 2rem;
-    margin-bottom: 2rem;
+}
+
+blockquote + h3 {
+    margin-top: 2rem;
 }
 
 ul,

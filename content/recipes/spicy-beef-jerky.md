@@ -7,15 +7,14 @@ title: Spicy Beef Jerky
 ## Ingredients
 
 - 1 kg beef (cheap lean cuts)
-- 1/2 cup soy sauce
-- 3/2 tbsp smoked paprika
+- 0.5 cup soy sauce
+- 1.5 tbsp smoked paprika
 - 1–2 tbsp chili flakes (depending on spiciness)
-- 1 tbsp ground black pepper
 - 2 tsp garlic powder
+- 2 tsp mala powder
+- 1 tbsp ground black pepper
+- 1 tsp MSG
 - 1 tsp ground roasted Sichuan pepper
-- 1/2 tbsp mala powder
-- 2/3 tsp MSG
-
 
 ## Steps
 
